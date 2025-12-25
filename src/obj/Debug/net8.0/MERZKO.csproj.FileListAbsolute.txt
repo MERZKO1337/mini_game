@@ -1,0 +1,14 @@
+C:\Users\MERZKO\Dekstop\ProjectBoOOOOO\bin\Debug\net8.0\MERZKO.exe
+C:\Users\MERZKO\Dekstop\ProjectBoOOOOO\bin\Debug\net8.0\MERZKO.deps.json
+C:\Users\MERZKO\Dekstop\ProjectBoOOOOO\bin\Debug\net8.0\MERZKO.runtimeconfig.json
+C:\Users\MERZKO\Dekstop\ProjectBoOOOOO\bin\Debug\net8.0\MERZKO.dll
+C:\Users\MERZKO\Dekstop\ProjectBoOOOOO\bin\Debug\net8.0\MERZKO.pdb
+C:\Users\MERZKO\Dekstop\ProjectBoOOOOO\obj\Debug\net8.0\MERZKO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MERZKO\Dekstop\ProjectBoOOOOO\obj\Debug\net8.0\MERZKO.AssemblyInfoInputs.cache
+C:\Users\MERZKO\Dekstop\ProjectBoOOOOO\obj\Debug\net8.0\MERZKO.AssemblyInfo.cs
+C:\Users\MERZKO\Dekstop\ProjectBoOOOOO\obj\Debug\net8.0\MERZKO.csproj.CoreCompileInputs.cache
+C:\Users\MERZKO\Dekstop\ProjectBoOOOOO\obj\Debug\net8.0\MERZKO.dll
+C:\Users\MERZKO\Dekstop\ProjectBoOOOOO\obj\Debug\net8.0\refint\MERZKO.dll
+C:\Users\MERZKO\Dekstop\ProjectBoOOOOO\obj\Debug\net8.0\MERZKO.pdb
+C:\Users\MERZKO\Dekstop\ProjectBoOOOOO\obj\Debug\net8.0\MERZKO.genruntimeconfig.cache
+C:\Users\MERZKO\Dekstop\ProjectBoOOOOO\obj\Debug\net8.0\ref\MERZKO.dll
